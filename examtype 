@@ -1,0 +1,20 @@
+-dry run:find the output ,debug,fill in the blanks ,basic java suggestions,write the program
+-paper exam
+
+100 marks:
+TCA1: 6-7th week,notice on 4th week
+TCA2; week 13, assingment :project
+
+write a return type method with parameter to find the area of triangle, call that method from main method.
+Public class Calculation{
+	public class Area(float l,float b){
+		float a= 1/2.0f*l*b;
+		retrun a;
+	}
+	public static void main(String[] args){
+		float a , b =2.23 l =2.2;
+		Calculation c = new Calculation();
+		a = c.Area(l,b);
+		System.out.printArea of triangle is"+a);
+	}
+}

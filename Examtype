@@ -1,0 +1,13 @@
+2.   	An interface class contains behaviours that a concrete class implements. Write java 
+code to do the following with respect to interface and concrete classes:
+
+a.	Create an interface class called Shape with the following method:
+-	Area() which returns the area of the shape
+b.	Create a concrete class called Cube which is a type of Shape with the following properties:
+-	attribute edge 
+-	a constructor which takes parameters to set the edge attribute
+-	Area() method which returns the area of a cube (which is 6*edge*edge)
+
+c.	Create a main method to create a Cube object that call it’s Area method. State what would be the area for your object
+
+(3, 10, 5)
